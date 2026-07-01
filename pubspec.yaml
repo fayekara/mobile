@@ -1,0 +1,30 @@
+name: gestion_redacteurs
+description: >
+  Application Flutter de gestion des rédacteurs du magazine "Magazine Infos".
+  Stockage local des données via SQLite (package sqflite).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Package permettant de manipuler une base de données SQLite en local
+  sqflite: ^2.3.0
+
+  # Package utilitaire pour construire des chemins de fichiers
+  # de manière compatible avec toutes les plateformes (Android/iOS)
+  path: ^1.9.0
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+# Indique à Flutter que ce projet utilise le Material Design
+flutter:
+  uses-material-design: true
